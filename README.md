@@ -2,7 +2,7 @@
 Wildlife dataset engineering and QA workbench for camera-trap data (LILA BC Biome Health – Maasai Mara 2018 workflow):
 dataset explorer, reproducible sampling, duplicate detection, bounding-box verification, QA checks, COCO/CSV export,
 CVAT import/export, and AI species identification.
-Live demo: https://wildlifevision-ai.onrender.com/(Hosted on a free plan: the first visit after a quiet period can take 30–60 seconds to wake up.)
+Live demo: https://wildlifevision-ai.onrender.com/ (Hosted on a free plan: the first visit after a quiet period can take 30–60 seconds to wake up.)
 ![WildlifeVision-AI](screenshot3.png)
 On startup the server downloads the **real** LILA BC *Biome Health Project Maasai Mara 2018* COCO Camera Traps metadata
 (37,075 images, image-level labels) and serves it to the app; Review shows the real photos streamed from LILA's public
