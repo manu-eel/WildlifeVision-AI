@@ -7,7 +7,7 @@ from fastapi.staticfiles import StaticFiles
 
 META_URL = os.getenv("LILA_METADATA_URL", "https://lilawildlife.blob.core.windows.net/lila-wildlife/biome-health-project-maasai-mara-2018/biome-health-project-maasai-mara-2018.json")
 IMG_BASE = os.getenv("LILA_IMAGE_BASE", "https://storage.googleapis.com/public-datasets-lila/biome-health-project-maasai-mara-2018/")
-MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 CODE = os.getenv("APP_ACCESS_CODE", "")
 FREE = int(os.getenv("FREE_TRIALS", "3"))
 CAP = int(os.getenv("DAILY_CAP", "150"))
